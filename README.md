@@ -1,4 +1,4 @@
-# Adithya Sarabu
+# Adithya
 
 I’m a B.Tech student at **NIT Agartala**. I build backend services and AI tools, and I’m interested in how systems handle concurrent work, move data, and respond under load.
 
