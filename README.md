@@ -4,7 +4,7 @@ I’m a B.Tech student at **NIT Agartala**. I build backend services and AI tool
 
 ## Selected projects
 
-- **[Study Bridge](https://github.com/positive-builder2/agent-bridge)** — A browser extension that lets me share a study page with ChatGPT. I choose which page to share and can revoke read-only access through the Model Context Protocol (MCP).
+- **[AI Teammates](https://github.com/positive-builder2/ai-teammates)** — A Next.js app for creating AI agents that remember instructions and keep working between visits. Each agent can use its own cloud desktop for tasks that require files or a browser.
 - **[Live sports commentary](https://github.com/positive-builder2/sport-websockets)** — A backend that streams commentary over WebSockets. Clients subscribe to individual matches, and the service stores match data in PostgreSQL.
 - **[Company knowledge assistant](https://github.com/positive-builder2/rbac-rag)** — A Python app that answers questions using documents available to each department. It combines keyword and vector search, then reranks the results before generating an answer.
 
